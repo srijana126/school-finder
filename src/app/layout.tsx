@@ -13,8 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "SchoolFinder – Discover the Best Schools for Your Child",
+  description:
+    "Find, evaluate, and compare schools near you. Read parent reviews, explore facilities, and get personalized school recommendations based on your child's assessment.",
+  keywords: ["school finder", "school reviews", "education", "school search", "parent reviews"],
 };
 
 export default function RootLayout({
