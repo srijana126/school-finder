@@ -1,10 +1,10 @@
-# Active Context: Next.js Starter Template
+# Active Context: SchoolFinder App
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**App Status**: ✅ Core pages built and deployed
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+SchoolFinder is a school discovery and evaluation app for parents. Built on Next.js 16 with TypeScript and Tailwind CSS 4.
 
 ## Recently Completed
 
